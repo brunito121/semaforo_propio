@@ -21,4 +21,5 @@ delay(2000);
 digitalWrite(amarillo, LOW);
 digitalWrite(rojo, HIGH);
 delay(5000);
+// aq
 }
